@@ -1,2 +1,2 @@
-# position-with-imu
+# Position Control with IMU
 Position Control With IMU
